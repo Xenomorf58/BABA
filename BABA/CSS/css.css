@@ -1,8 +1,8 @@
 @font-face {
     font-family: CloisterBlack;
-    src: url(../Fonts/cloister_black/CloisterBlack.ttf);
+    src: url(../Font/cloister_black/CloisterBlack.ttf);
 }
 @font-face {
     font-family:'Times_New_Romane';
-    src: url(../Fonts/Time_New_Romane/times.ttf);
+    src: url(../Font/Time_New_Romane/times.ttf);
 }
