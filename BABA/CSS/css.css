@@ -2,7 +2,38 @@
     font-family: CloisterBlack;
     src: url(../Font/cloister_black/CloisterBlack.ttf);
 }
+
 @font-face {
-    font-family:'Times_New_Romane';
+    font-family: 'Times_New_Romane';
     src: url(../Font/Time_New_Romane/times.ttf);
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    position: relative;
+    padding-bottom: 6em;
+    font-size: 1em;
+    color: #000000;
+    /*Couleurs trop foncés marchent pas avec notre font actuelle :(*/
+    background-color: #cbb5cd;
+}
+
+h1 {
+    color: #d0cce0;
+}
+
+header,
+footer {
+    background-color: #231527;
+    padding: 20px 50px 20px 50px;
+    /*Des marges : haut, droite, bas, gauche*/
+}
+
+p {
+    padding: 25px;
+    /*Pour que le paragraphe ne soit pas collé tout à gauche*/
 }
