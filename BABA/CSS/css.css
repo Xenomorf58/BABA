@@ -10,6 +10,7 @@
 
 html {
     height: 100%;
+    display : block;
 }
 
 body {
@@ -22,8 +23,16 @@ body {
     background-color: #cbb5cd;
 }
 
+.btn {
+    color : white;
+}
+
+.btn:hover{
+    color : lightblue;
+}
+
 h1 {
-    color: #d0cce0;
+    color: #000000;
 }
 
 header,
@@ -32,6 +41,15 @@ footer {
     padding: 20px 50px 20px 50px;
     /*Des marges : haut, droite, bas, gauche*/
 }
+
+
+h1, p {
+    padding: 25px;
+    /*Pour que le paragraphe ne soit pas collé tout à gauche*/
+    /*Pour l'instant je rajoute les titres aussi, on verra comment on arrange après. Il va peut être faire une balise avec une classe spéciale*/
+}
+
+
 
 p {
     padding: 25px;
