@@ -72,3 +72,18 @@ p {
     text-decoration: underline;
     /*Sert à pouvoir souligner du texte*/
 }
+
+table {
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+    border-collapse: collapse;
+    font-family: "Cherry_Bomb_One", sans-serif;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 2px solid #ffffff;
+}
