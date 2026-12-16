@@ -10,7 +10,7 @@
 
 html {
     height: 100%;
-    display : block;
+    display: block;
 }
 
 body {
@@ -24,11 +24,11 @@ body {
 }
 
 .btn {
-    color : white;
+    color: white;
 }
 
-.btn:hover{
-    color : lightblue;
+.btn:hover {
+    color: lightblue;
 }
 
 h1 {
@@ -43,7 +43,8 @@ footer {
 }
 
 
-h1, p {
+h1,
+p {
     padding: 25px;
     /*Pour que le paragraphe ne soit pas collé tout à gauche*/
     /*Pour l'instant je rajoute les titres aussi, on verra comment on arrange après. Il va peut être faire une balise avec une classe spéciale*/
@@ -54,4 +55,20 @@ h1, p {
 p {
     padding: 25px;
     /*Pour que le paragraphe ne soit pas collé tout à gauche*/
+}
+
+.presentation {
+    max-width: 700px;
+    margin: 25px;
+    padding: 40px;
+}
+
+.espace_bas {
+    margin-bottom: 20px;
+    /*Sert à ajouter un espace sous le paragraphe sans utiliser <br>, mais je suis pas convaincue du truc pour l'instant*/
+}
+
+.souligne {
+    text-decoration: underline;
+    /*Sert à pouvoir souligner du texte*/
 }
